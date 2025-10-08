@@ -3,6 +3,8 @@
 public class Main {
     public static void main(String[] args) {
         System.out.println("Aydinjan qand");
+        System.out.println("Salom Watandar");
+        System.out.println("Afghanistan");
 
 
     }
